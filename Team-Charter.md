@@ -29,15 +29,28 @@ Just get it done
 Wants to drive the project
 
 ### Responsibilities
+Matt - Setup meetings, lead scrum (scrum master),
+Myles - Refine requirements out of the client.
+Khye - Identify technologies for back end platform
+Mitch - Identify technologies for the front end platform
+
 ### Rules
-### 
+Conflict Management
+Majority rules - ties go to mentor. 
+No dumb questions
+Not test driven coding
+
 ## Software
 
 ## Meetings
+SCRUM - 1 week sprints
+planning and retro in 1 meeting
+Internal dev - ad-hoc pulse updates
 
 ## Time Availability
+Matt - Work 7-3 M-F. Offline during these times. Otherwise available and uni is #1 priority,
 
-## Roles
+
 
 ## Team Charter Template
 [SNOW Project Charter Template.docx](https://github.com/user-attachments/files/16493632/SNOW.Project.Charter.Template.docx)
