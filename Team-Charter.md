@@ -49,7 +49,7 @@ Internal dev - ad-hoc pulse updates
 
 ## Time Availability
 Matt - Work 7-3 M-F. Offline during these times. Otherwise available and uni is #1 priority,
-
+Khye - Work 8-4 M-F. Mostly unavailable during work hours. Kids 5-8 generally unavailable have phone though.
 
 
 ## Team Charter Template
@@ -57,3 +57,4 @@ Matt - Work 7-3 M-F. Offline during these times. Otherwise available and uni is 
 
 ## Communication
 Matt is happy to be asked question whenever where ever. Happy to be questioned on parts to ensure communication is healthy.
+Khye is willing to take questions/calls/texts whenever.
