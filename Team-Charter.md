@@ -58,4 +58,5 @@ Khye - Work 8-4 M-F. Mostly unavailable during work hours. Kids 5-8 generally un
 
 ## Communication
 Matt is happy to be asked question whenever where ever. Happy to be questioned on parts to ensure communication is healthy.
+
 Khye is willing to take questions/calls/texts whenever.
