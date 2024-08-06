@@ -40,6 +40,9 @@ Majority rules - ties go to mentor.
 No dumb questions
 Not test driven coding
 
+### Relationships
+
+
 ## Software
 
 ## Meetings
