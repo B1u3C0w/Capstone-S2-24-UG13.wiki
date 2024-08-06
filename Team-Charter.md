@@ -41,7 +41,9 @@ No dumb questions
 Not test driven coding
 
 ### Relationships
-
+In team
+With the mentor
+with the sponsor
 
 ## Software
 
