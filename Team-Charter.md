@@ -44,6 +44,7 @@ Not test driven coding
 In team
 With the mentor
 with the sponsor
+With other team doing same project
 
 ## Software
 
