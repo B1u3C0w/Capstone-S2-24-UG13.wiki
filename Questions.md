@@ -12,6 +12,8 @@
 * What resources do you currently have which you would like to be used before new options.
 * What restrictions do we have for resources.
 * Any further information on resources we need to know.
+* Content to be provided - images, data etc.
+* Databases
 
 # Whova
 * Previous issues with the Whova application.
