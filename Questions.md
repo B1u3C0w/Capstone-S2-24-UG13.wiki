@@ -34,13 +34,15 @@
 * How often would you like to be involved.
 * Methods of comms.
 
-# Organisational Structure
+# Other
+* Organisational Structure
 
 
 
 
 
 
+#SCRAP
 What do they want as an MVP?
 
 What do they see as success?
