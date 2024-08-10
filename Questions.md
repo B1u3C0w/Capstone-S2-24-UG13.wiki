@@ -1,3 +1,24 @@
+# Scope
+* MVP
+* Desired
+* What do you see as success
+* How do they see us working alongside the other team on the project as well.
+* Not in scope
+
+# Whova
+* Previous issues with the Whova application.
+* Good factors from Whova. 
+* Do they have the ability to show us a demo of the Whova application.
+
+# Milestones
+* Wireframes
+* Infrastructure setup
+
+
+
+
+
+
 What do they want as an MVP?
 
 What do they see as success?
