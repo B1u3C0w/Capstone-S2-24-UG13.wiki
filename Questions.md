@@ -4,6 +4,9 @@
 * What do you see as success
 * How do they see us working alongside the other team on the project as well.
 * Not in scope
+* Business Rules
+* Assumptions
+* Timelines - Probably for the mentor not sponsor
 
 # Resources
 * What resources do you currently have which you would like to be used before new options.
