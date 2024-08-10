@@ -37,8 +37,12 @@
 * How often would you like to be involved.
 * Methods of comms.
 
+# Future Questions
+Secret Management
+
 # Other
 * Organisational Structure
+
 
 
 
