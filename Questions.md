@@ -1,7 +1,7 @@
 # Scope
 * What is the desired outcome of the project from this team?
 * MVP - What would be the minimal product you would accept given the timeframe, development skills and budgeting.
-Musts
+> * Musts
 > * Should’s
 > * Could’s
 > * Won’ts
