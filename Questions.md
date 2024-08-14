@@ -44,7 +44,11 @@
 * Methods of comms.
 
 # Future Questions
-Secret Management
+* Secret Management
+* What is a ticketing platform? Would you be open to moving it the conference app? Alt pricing is per ticket.
+* Do you currently integrate directly with EasyChair or do you use data dumps to store papers on your website?
+* How is the schedule managed? Where is it stored?
+
 
 # Other
 * Organisational Structure
