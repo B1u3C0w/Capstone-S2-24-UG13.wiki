@@ -49,6 +49,7 @@
 * Do you currently integrate directly with EasyChair or do you use data dumps to store papers on your website?
 * How is the schedule managed? Where is it stored?
 * is ACIS not-for-profit?
+*where do you want the papers to be linked? Speaker profile, papers widget?
 
 
 # Other
