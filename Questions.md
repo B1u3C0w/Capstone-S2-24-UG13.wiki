@@ -48,6 +48,7 @@
 * What is a ticketing platform? Would you be open to moving it the conference app? Alt pricing is per ticket.
 * Do you currently integrate directly with EasyChair or do you use data dumps to store papers on your website?
 * How is the schedule managed? Where is it stored?
+* is ACIS not-for-profit?
 
 
 # Other
