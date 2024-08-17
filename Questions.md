@@ -45,10 +45,10 @@
 
 # Future Questions
 * Secret Management
-* What is a ticketing platform? Would you be open to moving it the conference app? Alt pricing is per ticket.
-* Do you currently integrate directly with EasyChair or do you use data dumps to store papers on your website?
-* How is the schedule managed? Where is it stored?
-* is ACIS not-for-profit?
+* What is a ticketing platform? Would you be open to moving it the conference app? Alt pricing is per ticket. - no dice
+* Do you currently integrate directly with EasyChair or do you use data dumps to store papers on your website? - Data dump stored. John to find contact for that
+* How is the schedule managed? Where is it stored? - Single offline doc. Happ to work out of app/platform for live schedule
+* is ACIS not-for-profit? Mayeb John will manage
 *where do you want the papers to be linked? Speaker profile, papers widget?
 
 
